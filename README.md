@@ -4,6 +4,8 @@
 
 **Deutsch** · [English](README.en.md)
 
+Entwickelt von [ossilampe](https://github.com/ossilampe).
+
 Deine Victron-Anlage auf dem Handy und in **Android Auto**: Solar, Akku, Netz und Verbrauch auf einen Blick, zu Hause, im Wohnmobil und auf dem Boot. Kostenlos und ohne Werbung.
 
 > [!NOTE]
@@ -100,8 +102,6 @@ Bevor die App in den Play Store darf, verlangt Google einen Test mit mindestens 
 Besonders hilfreich sind Tester mit Android Auto und Muttersprachler für Französisch, Italienisch, Niederländisch und Schwedisch.
 
 ## Rechtliches
-
-Entwickelt von [ossilampe](https://github.com/ossilampe).
 
 Dies ist eine private, **inoffizielle** App. Sie stammt nicht von Victron Energy und steht in keiner Verbindung zu Victron Energy. „Victron“ ist eine Marke ihres jeweiligen Inhabers, ebenso „Android Auto“, „Google Play“ und „Shelly“.
 
