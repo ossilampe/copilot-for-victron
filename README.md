@@ -86,6 +86,8 @@ Der Token ist ein Schlüssel, mit dem die App deine Anlage lesen darf. Dein VRM-
 - Der Zugangstoken liegt verschlüsselt auf deinem Handy. Gib ihn niemandem und schreibe ihn auch nicht in eine Fehlermeldung.
 - Handy verloren? Lösche den Token im VRM-Portal, dann ist der Zugriff gesperrt.
 
+Ausführlich steht das in der [Datenschutzerklärung](https://ossilampe.github.io/copilot-for-victron/datenschutz.html#de).
+
 ## Tester werden
 
 Bevor die App in den Play Store darf, verlangt Google einen Test mit mindestens 12 Personen über 14 Tage.

@@ -86,6 +86,8 @@ The token is a key that lets the app read your installation. It does not need yo
 - The access token is stored encrypted on your phone. Do not share it, and do not put it in a bug report.
 - Lost your phone? Delete the token in the VRM portal to block access.
 
+Read the full [privacy policy](https://ossilampe.github.io/copilot-for-victron/datenschutz.html#en).
+
 ## Become a tester
 
 Before the app may enter the Play Store, Google requires a test with at least 12 people over 14 days.
