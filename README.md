@@ -101,6 +101,8 @@ Besonders hilfreich sind Tester mit Android Auto und Muttersprachler für Franz�
 
 ## Rechtliches
 
+Entwickelt von [ossilampe](https://github.com/ossilampe).
+
 Dies ist eine private, **inoffizielle** App. Sie stammt nicht von Victron Energy und steht in keiner Verbindung zu Victron Energy. „Victron“ ist eine Marke ihres jeweiligen Inhabers, ebenso „Android Auto“, „Google Play“ und „Shelly“.
 
 Hier findest du die Dokumentation. Der Quellcode der App ist nicht enthalten.

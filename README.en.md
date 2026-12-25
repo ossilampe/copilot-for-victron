@@ -101,6 +101,8 @@ Testers with Android Auto and native speakers of French, Italian, Dutch and Swed
 
 ## Legal
 
+Developed by [ossilampe](https://github.com/ossilampe).
+
 This is a private, **unofficial** app. It is not made by Victron Energy and is not affiliated with Victron Energy. “Victron” is a trademark of its respective owner, as are “Android Auto”, “Google Play” and “Shelly”.
 
 This is the documentation. The source code of the app is not included.
