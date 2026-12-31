@@ -1,10 +1,12 @@
-![Copilot for Victron](bilder/titel.png)
+![VoltPilot](bilder/titel.png)
 
-# Copilot for Victron
+# VoltPilot
 
 **Deutsch** · [English](README.en.md)
 
 Entwickelt von [ossilampe](https://github.com/ossilampe).
+
+*Bis Dezember 2026 hieß die App „Copilot for Victron“.*
 
 Deine Victron-Anlage auf dem Handy und in **Android Auto**: Solar, Akku, Netz und Verbrauch auf einen Blick, zu Hause, im Wohnmobil und auf dem Boot. Kostenlos und ohne Werbung.
 
@@ -25,7 +27,7 @@ Alle Bilder zeigen erfundene Demo-Werte.
 - **Favoriten schalten:** Schalter am GX-Gerät, zum Beispiel ein Shelly für Licht, Pumpe oder Garagentor
 - **Schutz vor Versehen:** auf Wunsch mit Rückfrage und am Handy zusätzlich mit Fingerabdruck oder PIN
 - **Android Auto:** große Kacheln, die du selbst auswählst
-- **Sprachen:** Deutsch, Englisch, Französisch, Italienisch, Niederländisch, Schwedisch
+- **Sprachen:** Deutsch, Englisch, Französisch, Italienisch, Niederländisch, Schwedisch, Spanisch, Türkisch
 - **Design:** hell, dunkel oder wie das Gerät
 
 ## Im Auto
@@ -99,7 +101,7 @@ Bevor die App in den Play Store darf, verlangt Google einen Test mit mindestens 
 3. Melde dich darüber als Tester an, lade die App und bleib bitte **mindestens 14 Tage** dabei.
 4. Schreib, was dir gefällt, was fehlt und was nicht funktioniert.
 
-Besonders hilfreich sind Tester mit Android Auto und Muttersprachler für Französisch, Italienisch, Niederländisch und Schwedisch.
+Besonders hilfreich sind Tester mit Android Auto und Muttersprachler für Französisch, Italienisch, Niederländisch, Schwedisch, Spanisch und Türkisch.
 
 ## Rechtliches
 

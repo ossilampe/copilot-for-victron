@@ -1,10 +1,12 @@
-![Copilot for Victron](bilder/titel.png)
+![VoltPilot](bilder/titel.png)
 
-# Copilot for Victron
+# VoltPilot
 
 [Deutsch](README.md) · **English**
 
 Developed by [ossilampe](https://github.com/ossilampe).
+
+*Until December 2026 the app was called “Copilot for Victron”.*
 
 Your Victron system on your phone and in **Android Auto**: solar, battery, grid and consumption at a glance, at home, in your motorhome and on your boat. Free and without ads.
 
@@ -25,7 +27,7 @@ All pictures show invented demo values.
 - **Switch favourites:** switches on the GX device, such as a Shelly for a light, pump or garage door
 - **Protection against mistakes:** optional confirmation, and on the phone also fingerprint or PIN
 - **Android Auto:** large tiles that you choose yourself
-- **Languages:** German, English, French, Italian, Dutch, Swedish
+- **Languages:** German, English, French, Italian, Dutch, Swedish, Spanish, Turkish
 - **Theme:** light, dark or same as the device
 
 ## In the car
@@ -99,7 +101,7 @@ Before the app may enter the Play Store, Google requires a test with at least 12
 3. Use it to join as a tester, install the app and please stay for **at least 14 days**.
 4. Tell me what you like, what is missing and what does not work.
 
-Testers with Android Auto and native speakers of French, Italian, Dutch and Swedish are especially welcome.
+Testers with Android Auto and native speakers of French, Italian, Dutch, Swedish, Spanish and Turkish are especially welcome.
 
 ## Legal
 
